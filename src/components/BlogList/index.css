@@ -1,0 +1,10 @@
+.list-container {
+  padding: 5px 15px 5px 15px;
+}
+
+.list-items {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  list-style-type: none;
+}
